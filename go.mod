@@ -1,4 +1,4 @@
-module github.com/li-go/gitwrapper
+module github.com/liyy2088/gitwrapper
 
 go 1.16
 

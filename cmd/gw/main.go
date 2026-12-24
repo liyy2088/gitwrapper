@@ -9,7 +9,7 @@ import (
 
 	"github.com/urfave/cli"
 
-	"github.com/li-go/gitwrapper"
+	"github.com/liyy2088/gitwrapper"
 )
 
 func getRepoConfig() *gitwrapper.RepoConfig {

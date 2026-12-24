@@ -4,7 +4,7 @@
 * Go 1.16
 
 ### Usage
-`go install github.com/li-go/gitwrapper/cmd/gw@latest`
+`go install github.com/liyy2088/gitwrapper/cmd/gw@latest`
 
 ```
 $ gw -h
